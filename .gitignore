@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data directories (large files, download separately). The downloader and
+# packager Python packages under data/download and data/process are source.
+/data/*
+!/data/download/
+!/data/download/*.py
+!/data/process/
+!/data/process/*.py
+data/raw/
+data/processed/
+*.parquet
+*.jsonl
+
+# Cache
+.cache/
+*.cache
+__pycache__/
+
+# Logs
+*.log
+logs/
+
+# Model checkpoints (too large for git)
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Nanochat cache
+nanochat/.venv/
+nanochat/__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.env
+secrets/
+.hyperbolic_key
+.hyperbolic_instance
+.vast_key
+.vast_instance
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+context/chatgpt-conversations/_ALL_TITLES.txt
+runs/launch_2026-07-06/.monitor-webhook-env
